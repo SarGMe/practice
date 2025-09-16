@@ -1,0 +1,2 @@
+чтобы все корректно работало, нужно установить библиотеку, введя в Terminal:
+pip install python-telegram-bot
